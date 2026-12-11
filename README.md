@@ -14,13 +14,13 @@ Choose the matching EXE under **Assets** on the release page. The SHA-256 values
 
 | Installer | File | Bytes | SHA-256 |
 | --- | --- | ---: | --- |
-| Retail Server | `Koovera-POS-Server-Setup-0.2.3.exe` | 481,619,056 | `f90e4be38d136afa64cd4ace6796f072a5572f0a922bc8c148c340dcdd6d5a62` |
-| Restaurant Server | `Koovera-Restaurant-Server-Setup-0.2.3.exe` | 481,619,059 | `540276f6ed5f06c5f1ba5f89667f3f1b06ac3f508b41cb9fb89572c56b881983` |
-| Shared Client | `Koovera-POS-Client-Setup-0.2.3.exe` | 83,917,249 | `57d0c1d3df8daec1cace653450ed6e532d70ecabd14d961bf0d27babb5d442f9` |
+| Retail Server | `Koovera-POS-Server-Setup-0.2.3.exe` | 482,042,003 | `261a7b3ebd92f1c0c233e280c3a3c915b69a2fad9bca0686940734709a8055b7` |
+| Restaurant Server | `Koovera-Restaurant-Server-Setup-0.2.3.exe` | 482,042,054 | `9a9d6e5645216aaaef31ee706f726b122f59e92fbf2ae30351487143b18bddec` |
+| Shared Client | `Koovera-POS-Client-Setup-0.2.3.exe` | 83,906,732 | `ba3fabd48dfe995d852ffb0be792bba3cdebfe9c3e64a97ac8053c4eeef8e46a` |
 
 ## Publishing a version
 
-Attach the final setup files to the version’s GitHub Release and check their byte counts and SHA-256 values. Update this README and the download links on koovera.com after the files are available. Keep the repository name and past release assets available so existing download links continue to work.
+Attach the final setup files to the version’s GitHub Release and check their byte counts and SHA-256 values. Update this README and the download links on koovera.com after the files are available. Keep the repository name, release tags and past release assets available so existing download links continue to work: a download link contains its release's tag.
 
 ## The old website
 
